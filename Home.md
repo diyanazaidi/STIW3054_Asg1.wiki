@@ -1,7 +1,3 @@
-:broken_heart: :broken_heart: :broken_heart:
-
-:neckbeard: :scream: :cry: :alien: :eyes: :tired_face::tired_face::tired_face::tired_face:
-
 List of Practicum Students
 
 No. | Matric No. | Name | Supervisor | 
