@@ -2,6 +2,11 @@ List of Practicum Students
 
 2018
 
+SCHOOL OF COMPUTING UUM
+
+SEMLasgwqvdjhma
+
+
 No. | Matric No. | Name | Supervisor | 
 --|--|--|-- 
 1 | 222705 | ABDULQADIR MOHAMED DIRIR | MOHD TARMIZI B MUSA | 
