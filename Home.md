@@ -4,7 +4,6 @@ List of Practicum Students
 
 SCHOOL OF COMPUTING UUM
 
-SEMLasgwqvdjhma
 
 
 No. | Matric No. | Name | Supervisor | 
