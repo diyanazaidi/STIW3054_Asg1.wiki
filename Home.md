@@ -3,7 +3,7 @@ List of Practicum Students
 2018
 
 No | Matric  | Name | Supervisor  | 
-:--:|--|--|-- 
+--|--|--|-- 
 1 | 218780 | SAFFREE MA | Dr Amran Ahmad | 
 2 | 223607 | WAN MEERA CHE AMI | Ahmad Tajudin Baharin | 
 3 | 223859 | ABDI FATAH ABUKAR AHMED | Rosmadi Bakar | 
