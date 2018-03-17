@@ -1,4 +1,4 @@
-# Asignment 1 STIW3054 A172
+# Welcome to StudentList
 
 ## STIX 3912 Practicum
 
@@ -6,7 +6,7 @@
 
 ### Stress 
 
-####hahahahahah
+
 No | Matric  | Name | Supervisor  | 
 :--:|:--:|--|-- 
 1 | 218780 | SAFFREE MA | Dr Amran Ahmad | 
