@@ -1,6 +1,8 @@
-# List of Practicum Students
+# Asignment 1 STIW3054 A172
 
-## A162
+## STIX 3912 Practicum
+
+### `U5a (BSc IT)`
 
 No | Matric  | Name | Supervisor  | 
 :--:|:--:|--|-- 
