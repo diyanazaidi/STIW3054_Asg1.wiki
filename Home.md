@@ -6,7 +6,6 @@
 
 ### Stress 
 
-####hahahahahah
 No | Matric  | Name | Supervisor  | 
 :--:|:--:|--|-- 
 1 | 218780 | SAFFREE MA | Dr Amran Ahmad | 
